@@ -7,7 +7,7 @@ To add the Delta library to your Rust project, you need to include it in your `C
 
 ```toml
 [dependencies]
-deltaml = { git = "https://github.com/delta-rs/delta", branch = "main" }
+deltaml = { git = "https://github.com/delta-rs/delta", branch = "master" }
 ```
 
 Currently we have not published Delta to [crates.io](https://crates.io), but if you want to experiment with it you can include it above as a git dependency.
