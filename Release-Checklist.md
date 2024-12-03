@@ -6,9 +6,10 @@ This checklist outlines the steps for preparing and publishing a release of Delt
 2. Close fixed issues.
 3. Verifying the correctness of versioning and ensuring that no old versions are not specified in each `Cargo.toml` file and documentation. 
 4. Update this [wiki](https://github.com/delta-rs/delta/wiki) if something is outdated or new information is needed to be added.
-5. Prepare release draft (currently with pre-release set) in GitHub repository.
-6. Publish the release on GitHub in GitHub repository.
+5. Prepare release draft in GitHub repository.
+6. Publish the release on GitHub in GitHub repository. Checkmark both the options:
+    1. Set as a pre-release
+    2. Create a discussion for this release
 7. Wait until `release.yml` workflow has been completed to publish library on crates.io (will be triggered by creating a release)
 8. Announce the new release for team members and stakeholders on:
-    1. [GitHub Discussions](https://github.com/orgs/delta-rs/discussions/categories/general)
-    2. [Official X account](https://x.com/deltaml_rs)
+    1. [Official X account](https://x.com/deltaml_rs)
