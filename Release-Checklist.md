@@ -1,0 +1,13 @@
+This checklist outlines the steps for preparing and publishing a release of Delta. It ensures that all necessary tasks, such as version updates, testing, documentation, and publishing, are completed in an organized and efficient manner. By following these steps, we can ensure a smooth release process, making the framework available to users with all features properly tested and documented.
+
+## Steps
+
+1. Generate API documentation locally with `cargo doc --no-deps` and verify that everything that has been changed/added are correct. 
+2. Close fixed issues.
+3. Verifying the correctness of versioning and ensuring that no old versions are not specified in each `Cargo.toml` file and documentation. 
+4. Prepare release draft (currently with pre-release set) in GitHub repository.
+5. Publish the release on GitHub in GitHub repository.
+5. Wait until `release.yml` workflow has been completed to publish library on crates.io (will be triggered by creating a release)
+5. Announce the new release for team members and stakeholders on:
+    1. [GitHub Discussions](https://github.com/orgs/delta-rs/discussions/categories/general)
+    2. [Official X account](https://x.com/deltaml_rs)
