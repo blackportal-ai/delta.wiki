@@ -30,7 +30,7 @@ use deltaml::data::MnistDataset;
 
 #[tokio::main]
 async fn main() {
-    // Loading the train and test data
+    // Load the train and test data
     let mut train_data = MnistDataset::load_train().await;
     let test_data = MnistDataset::load_test().await;
 }
