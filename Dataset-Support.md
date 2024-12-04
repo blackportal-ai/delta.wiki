@@ -2,15 +2,17 @@
 
 Currently, the project supports the following datasets:
 
-### MNIST
+### Image Datasets
+
+#### MNIST
 
 The MNIST dataset is a large database of handwritten digits that is commonly used for training various image processing systems. It includes 60,000 training images and 10,000 testing images.
 
-### CIFAR-10
+#### CIFAR-10
 
 The CIFAR-10 dataset consists of 60,000 32x32 color images in 10 different classes, with 6,000 images per class. It is widely used for training machine learning and computer vision algorithms.
 
-### Custom
+### Custom Datasets
 
 We do not support for custom datasets (yet!), however we plan to include that in the initial alpha release.
 
