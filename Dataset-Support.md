@@ -1,3 +1,5 @@
+## Supported Datasets
+
 Currently, the project supports the following datasets:
 
 ### MNIST
