@@ -20,7 +20,9 @@ We do not support for custom datasets (yet!), however we plan to include that in
 
 To see examples of how to use these datasets in your projects, refer to the `examples/image_classification` directory. This directory contains example scripts demonstrating how to load and preprocess the MNIST and CIFAR-10 datasets, as well as how to train and evaluate models using these datasets.
 
-### Example: Loading MNIST Dataset
+### Image Datasets
+
+#### Example: Loading MNIST Dataset
 
 ```rust
 use deltaml::common::DatasetOps;
