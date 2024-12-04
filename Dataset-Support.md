@@ -28,7 +28,8 @@ To see examples of how to use these datasets in your projects, refer to the `exa
 use deltaml::common::DatasetOps;
 use deltaml::data::MnistDataset;
 
-fn main() {
+#[tokio::main]
+async fn main() {
     // Loading the train and test data
     let mut train_data = MnistDataset::load_train().await;
     let test_data = MnistDataset::load_test().await;
