@@ -12,6 +12,10 @@ The MNIST dataset is a large database of handwritten digits that is commonly use
 
 The CIFAR-10 dataset consists of 60,000 32x32 color images in 10 different classes, with 6,000 images per class. It is widely used for training machine learning and computer vision algorithms.
 
+#### ImageNetV2
+
+The ImageNetV2 dataset contains 10,000 images across 1,000 classes, designed to mirror the structure and labeling of the original ImageNet dataset. It was created to evaluate model generalization and robustness by testing on new images while maintaining the same class definitions. ImageNetV2 is widely used for benchmarking large-scale image classification models.
+
 ### Custom Datasets
 
 We do not support for custom datasets (yet!), however we plan to include that in the initial alpha release.
