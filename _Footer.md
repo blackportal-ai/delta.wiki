@@ -1,2 +1,2 @@
 **Copyright (c) 2024-present, Delta Contributors.**  
-[𝕏 @deltaml_rs](https://x.com/#!/deltaml_rs) | [GitHub Discussions](https://github.com/orgs/delta-rs/discussions)
+[𝕏 @deltaml_org](https://x.com/#!/deltaml_org) | [GitHub Discussions](https://github.com/orgs/delta-rs/discussions) | [Official Website](https://deltaml.org)
